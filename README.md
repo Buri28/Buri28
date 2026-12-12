@@ -24,6 +24,10 @@
 | [SkyLight](https://github.com/Buri28/SkyLight)| MOD<br>(C#) | 既存Environment（環境）の背景や構造物の色を変更したり非表示にするMOD | v0.1.0<br>(2026-11-01) | BS 1.40.8 / 1.44.1 |
 | [ModMemoryProfiler](https://github.com/Buri28/ModMemoryProfiler) | MOD<br>(C#) | MODのメモリプロファイラ | 試作段階<br>(製作者環境のリーク調査中) | BS 1.39.1 / 1.40.8 |
 
+## その他
+| ツール | 区分 | 概要 | バージョン | 動作確認バージョン |
+| --- | --- | --- | --- | --- |
+| [TinyHonyakuRouter](https://github.com/Buri28/TinyHonyakuRouter) | ツール<br>(C#)　 | Windowsで動く翻訳中継アプリです。 Bergamotを使用した内蔵エンジンがありローカル翻訳ができます。| v0.1.3<br>(2026-12-12) | Win11 |
 
 ※案だしレベルで検討中  
 ・リプレイ解析ツール：BeatLeaderのリプレイからフォアハンドとバックハンドに分けて解析  
