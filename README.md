@@ -27,7 +27,7 @@
 ## その他
 | ツール | 区分 | 概要 | バージョン | 動作確認バージョン |
 | --- | --- | --- | --- | --- |
-| [TinyHonyakuRouter](https://github.com/Buri28/TinyHonyakuRouter) | ツール<br>(C#)　 | Windowsで動く翻訳中継アプリです。 Bergamotを使用した内蔵エンジンがありローカル翻訳ができます。<br>**※MyBeatSaberStats、MapMemoから直接ダウンロード可能** | v0.1.3 ★New<br>(2026-12-12) | Win11 |
+| [TinyHonyakuRouter](https://github.com/Buri28/TinyHonyakuRouter) | ツール<br>(C#)　 | Windowsで動く翻訳中継アプリです。 Bergamotを使用した内蔵エンジンがありローカル翻訳ができます。<br>**※MyBeatSaberStats、MapMemoから直接ダウンロード可能** | v0.2.0 ★New<br>(2026-12-19) | Win11 |
 
 ※案だしレベルで検討中  
 ・リプレイ解析ツール：BeatLeaderのリプレイからフォアハンドとバックハンドに分けて解析  
